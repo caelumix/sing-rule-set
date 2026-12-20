@@ -3,7 +3,18 @@
   "rules": [
     {
       "domain_suffix": [
+        "lfthirtytwo.com",
+        "lz15uu.com",
         "mgnacg.com"
+      ]
+    },
+    {
+      "domain_regex": [
+        "^(.+\\.)?(lzcdn|lzfile|lzv|lzp)[a-z0-9]*\\.com$",
+        "^(.+\\.)?cdnlz\\d+\\.com$",
+        "^(.+\\.)?lz-cdn\\d*\\.com$",
+        "^(.+\\.)?lzizy[0-8]?\\.(com|net)$",
+        "^(.+\\.)?ryplay\\d+\\.com$"
       ]
     }
   ]
